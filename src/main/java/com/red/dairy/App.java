@@ -10,6 +10,6 @@ public class App
     {
         System.out.println( "Welcome to  TSD DevOps Master Class" );
         System.out.println( "My name is Dotun Samuel" );
-        System.out.println( "I am learning Java, Maven, Git, and GitHub" );
+        System.out.println( "This is me making a change to my feature branch" );
     }
 }
